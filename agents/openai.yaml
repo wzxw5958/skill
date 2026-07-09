@@ -1,6 +1,6 @@
 interface:
   display_name: "王青.skill"
   short_description: "清华电动力学课程风格、复习规划与题型预测助手"
-  default_prompt: "Use $wang-qing to analyze electrodynamics lecture notes, infer Wang Qing-style course priorities, and generate study-focused exam predictions."
+  default_prompt: "Use $wang-qing 分析我的电动力学讲义，整理王青课程风格的复习重点，并生成用于学习的题型预测。"
 policy:
   allow_implicit_invocation: true

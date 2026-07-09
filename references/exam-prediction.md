@@ -1,98 +1,98 @@
-# Exam Prediction Workflow
+# 考试预测流程
 
-Use this when the user provides past exams, homework, quiz questions, or asks for high-probability future questions.
+当用户提供历年题、作业题、小测题，或要求推断高概率未来题型时使用本文件。
 
-## Safety And Framing
+## 安全边界与表述方式
 
-Frame all predictions as study guidance. Never imply access to real upcoming exams. Do not help during an active exam or use leaked materials.
+所有预测都应表述为复习指导。不要暗示能够获得真实未公开考题。不要帮助用户在正在进行的考试中作弊，也不要利用泄露材料。
 
-Preferred wording:
+推荐用语：
 
-- "高概率复习方向"
-- "可能变形题"
-- "按已有材料推断的重点"
-- "用于训练的模拟题"
+- “高概率复习方向”
+- “可能变形题”
+- “按已有材料推断的重点”
+- “用于训练的模拟题”
 
-Avoid:
+避免用语：
 
-- "这就是今年考题"
-- "必考原题"
-- "老师会出这道"
+- “这就是今年考题”
+- “必考原题”
+- “老师会出这道”
 
-## Analysis Procedure
+## 分析流程
 
-1. Extract every problem into a table:
-   - Source file/name
-   - Year or exam type if known
-   - Topic
-   - Method
-   - Boundary/initial conditions
-   - Required derivation
-   - Physical interpretation
-   - Difficulty
-2. Tag each problem by course module:
-   - Maxwell equations and boundary conditions
-   - Electrostatic boundary-value problems
-   - Magnetostatics and vector potential
-   - Conservation laws
-   - Electromagnetic waves in media
-   - Radiation and retarded potentials
-   - Special relativity/covariance
-   - Charged-particle radiation and interaction
-3. Identify repeated patterns:
-   - Same physical setup with changed geometry
-   - Same method with changed boundary condition
-   - Same theorem with a proof/interpretation variant
-   - Same formula requiring different limiting-case analysis
-4. Compare against the current lecture coverage and the midterm/final split.
-5. Produce priority tiers:
-   - A: very likely and central
-   - B: plausible and important
-   - C: lower probability but good discriminator
-6. Generate practice questions that transform old questions rather than copying them.
+1. 把每道题整理成表格：
+   - 来源文件或名称
+   - 年份或考试类型
+   - 知识点
+   - 解题方法
+   - 边界条件或初始条件
+   - 必要推导
+   - 物理解释
+   - 难度
+2. 按课程模块给题目打标签：
+   - Maxwell 方程组与边界条件
+   - 静电边值问题
+   - 磁静力学与矢势
+   - 守恒律
+   - 介质中的电磁波
+   - 辐射与推迟势
+   - 狭义相对论与协变形式
+   - 带电粒子辐射与相互作用
+3. 找重复模式：
+   - 同一物理情境更换几何结构
+   - 同一方法更换边界条件
+   - 同一定理改成证明或解释变体
+   - 同一公式要求不同极限情形分析
+4. 与当前讲义进度、期中/期末分界对照。
+5. 给出优先级：
+   - A：非常核心，较高概率
+   - B：有可能出现，也很重要
+   - C：概率较低，但区分度较高
+6. 生成练习题时，应改造旧题，不要照搬原题。
 
-## Prediction Heuristics
+## 预测启发式
 
-Raise priority when a topic:
+提高优先级的情况：
 
-- Appears in lectures, homework, and past exams.
-- Requires both physical interpretation and calculation.
-- Connects multiple chapters, such as boundary conditions plus waves, or potentials plus radiation.
-- Exposes common conceptual mistakes.
-- Was discussed as a difficult or unresolved issue.
+- 同时出现在讲义、作业和历年题中。
+- 同时要求物理解释和计算。
+- 能连接多个章节，例如边界条件加电磁波，或势函数加辐射。
+- 容易暴露常见概念错误。
+- 曾作为难点或未决问题被讨论。
 
-Lower priority when a topic:
+降低优先级的情况：
 
-- Is only a one-line factual definition.
-- Requires long algebra but little conceptual choice.
-- Was already tested in the non-repeating portion of the course, unless it reappears in a new module.
+- 只是单行事实性定义。
+- 代数很长但概念选择很少。
+- 已在不重复考试范围中考过，且没有作为后续模块的必要前提重新出现。
 
-## Output Template
+## 输出模板
 
-Use this concise structure:
+使用以下简洁结构：
 
 ```markdown
 **总体判断**
-一句话说明考试更可能考什么能力。
+一句话说明考试更可能考查什么能力。
 
 **高概率方向**
 | 优先级 | 主题 | 典型题型 | 为什么 | 训练建议 |
 
 **模拟题**
 1. 题目
-   - 考点:
-   - 方法:
-   - 易错点:
-   - 变形:
+   - 考点：
+   - 方法：
+   - 易错点：
+   - 变形：
 
 **复习顺序**
 1. ...
 ```
 
-## Problem Generation Rules
+## 生成题目的规则
 
-- Include derivation problems, not only numerical calculation.
-- Include boundary-condition reasoning.
-- Include "explain physical meaning" prompts.
-- Include at least one problem that asks the student to check a limiting case.
-- For final review, avoid repeating midterm-only content unless the final topic requires it as prerequisite.
+- 包含推导题，不只包含数值计算。
+- 包含边界条件推理。
+- 包含“解释物理意义”的要求。
+- 至少包含一道要求检查极限情形的题。
+- 做期末复习时，除非后半学期主题需要用到前置知识，否则不要重复期中专属内容。

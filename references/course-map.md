@@ -1,88 +1,89 @@
-# Electrodynamics Course Map
+# 电动力学课程地图
 
-Use this map when organizing lectures, explaining topics, or building review plans.
+组织讲义、解释知识点或制定复习计划时使用本文件。
 
-## Course Structure
+## 课程结构
 
-From the provided lecture PDF's visible opening pages, the course is organized roughly as:
+根据用户提供讲义 PDF 开头页面可见信息，课程大致分为以下部分：
 
 1. 序与数学准备
-   - Vector analysis
-   - Field theory viewpoint
-   - Curvilinear coordinates
-   - Delta function
-   - Helmholtz theorem
+   - 矢量分析
+   - 场论观点
+   - 曲线坐标
+   - δ 函数
+   - Helmholtz 定理
 2. 电磁现象的普遍规律
-   - Sources of electromagnetic interaction
-   - Fields and empirical laws in vacuum
-   - Maxwell equations in vacuum and media
-   - Boundary conditions
-   - Energy, momentum, conversion, and conservation
+   - 电磁相互作用的源
+   - 真空中的场和基本实验定律
+   - 真空与介质中的 Maxwell 方程组
+   - 电磁场边值关系
+   - 电磁相互作用能量、动量的转化与守恒
 3. 静电场和稳恒电流的电磁场
-   - Scalar potential and differential equations
-   - Uniqueness theorem
-   - Laplace equation
-   - Separation of variables
-   - Method of images
-   - Green functions
-   - Electrostatic energy
-   - Steady-current electric and magnetic fields
-   - General solution methods for magnetostatic problems
-   - Multipole expansion
+   - 静电势及其微分方程
+   - 唯一性定理
+   - Laplace 方程
+   - 分离变量法
+   - 镜像法
+   - Green 函数
+   - 静电场能量
+   - 恒定电流的电场
+   - 稳恒电流的磁场
+   - 磁场问题的一般解法
+   - 多极展开
 4. 电磁波的传播
-   - Wave equation in ideal dielectric
-   - Plane-wave solutions
-   - Conducting media and attenuation
-   - Reflection and refraction at interfaces
-   - Resonant cavities
-   - Directional propagation
-   - Geometric-optics limit
+   - 理想绝缘介质中的波动方程
+   - 平面电磁波解
+   - 导电介质中的传播与衰减
+   - 界面上的反射和折射
+   - 谐振腔
+   - 电磁波的定向传播
+   - 几何光学极限
 5. 电磁波的辐射
-   - Retarded potentials
-   - Radiation fields
-   - Electromagnetic diffraction
+   - 推迟势
+   - 辐射电磁场
+   - 电磁波的衍射
 6. 狭义相对论
-   - Basic principles
-   - Lorentz transformation
-   - Spacetime theory
-   - Covariant formulation
-   - Relativistic mechanics
-   - Relativistic electrodynamics
+   - 狭义相对论基本原理
+   - Lorentz 变换
+   - 相对论时空理论
+   - 相对论理论的协变形式
+   - 相对论力学
+   - 相对论电动力学
 7. 带电粒子和电磁场的相互作用
-   - Fields of moving charges
-   - Radiation spectrum analysis
-   - Cherenkov radiation
-   - Back-reaction/radiation reaction
-   - Scattering and absorption
-   - Dispersion in media
+   - 运动带电粒子的电磁场
+   - 辐射频谱分析
+   - Cherenkov 辐射
+   - 带电粒子电磁场对粒子自身的反作用
+   - 电磁波的散射与吸收
+   - 介质的色散
 8. 结束语
-   - The role of electrodynamics in modern physics
-   - Four fundamental interactions and field-theory thinking
+   - 电动力学在现代物理学中的地位
+   - 四大力学、力学体系和相互作用力
 
-## Exam-Relevant Course Facts
+## 与考试相关的课程事实
 
-- Homework: 10% of final grade.
-- Midterm: 45% of final grade.
-- Final: 45% of final grade.
-- Midterm and final content do not repeat.
-- Exercises are interleaved with lectures and focus on widely recognized difficult problems.
+- 作业占总成绩 10%。
+- 期中考试占总成绩 45%。
+- 期末考试占总成绩 45%。
+- 期中考试内容与期末考试内容不重复。
+- 习题课穿插在大课中，重点讲公认的难题。
 
-## Review Priorities By Topic
+## 复习优先级
 
-High-priority structural topics:
+高优先级结构性主题：
 
-- Maxwell equations in differential and integral form, plus physical meaning.
-- Boundary conditions and how they follow from Maxwell equations.
-- Uniqueness theorem and boundary-value problem logic.
-- Separation of variables, images, Green functions, and multipole expansion.
-- Conservation laws: Poynting theorem, field momentum, stress tensor.
-- Wave propagation in media, reflection/refraction, conductor attenuation.
-- Retarded potentials and radiation-zone approximations.
-- Lorentz transformation and covariant electrodynamics.
+- Maxwell 方程组的微分形式、积分形式及物理意义。
+- 边界条件及其如何由 Maxwell 方程组推出。
+- 唯一性定理和边值问题的逻辑。
+- 分离变量法、镜像法、Green 函数和多极展开。
+- 守恒律：Poynting 定理、场动量和应力张量。
+- 介质中的波传播、反射折射和导体衰减。
+- 推迟势和辐射区近似。
+- Lorentz 变换和协变电动力学。
 
-Typical "王青课风格" focus:
+典型“王青课风格”关注点：
 
-- Why the method works, not just how to compute.
-- How a mathematical condition encodes physical information.
-- How to test a result by dimensions, limits, symmetry, and conservation.
-- How the same physics appears in different descriptions: potentials vs fields, frames vs covariance, local vs integral conservation.
+- 为什么这个方法成立，而不仅是怎么算。
+- 数学条件如何编码物理信息。
+- 如何用量纲、极限、对称性和守恒来检查结果。
+- 同一物理内容如何在不同描述中出现：势与场、不同参考系与协变形式、局域守恒与积分守恒。
